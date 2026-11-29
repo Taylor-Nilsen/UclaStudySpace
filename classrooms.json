@@ -417,7 +417,7 @@
      "type": "SEM 3",
      "start_time": "06:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 58,
+     "enrolled": 55,
      "capacity": 100
     }
    ],
@@ -501,7 +501,7 @@
      "type": "SEM 3",
      "start_time": "06:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 58,
+     "enrolled": 55,
      "capacity": 100
     }
    ],
@@ -14642,7 +14642,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "06:20 PM",
-     "enrolled": 48,
+     "enrolled": 47,
      "capacity": 0
     }
    ],
@@ -18173,7 +18173,7 @@
      "type": "DIS 1B",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 46,
+     "enrolled": 45,
      "capacity": 51
     },
     {
@@ -36334,7 +36334,7 @@
      "type": "LEC 3",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 22,
+     "enrolled": 21,
      "capacity": 15
     },
     {
@@ -36434,7 +36434,7 @@
      "type": "LEC 3",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 22,
+     "enrolled": 21,
      "capacity": 15
     },
     {
