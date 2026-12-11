@@ -350,7 +350,7 @@
      "type": "DIS 1B",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 50,
+     "enrolled": 49,
      "capacity": 50
     }
    ],
@@ -427,7 +427,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 100,
+     "enrolled": 99,
      "capacity": 100
     },
     {
@@ -511,7 +511,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 100,
+     "enrolled": 99,
      "capacity": 100
     },
     {
@@ -850,16 +850,7 @@
   },
   "no_calendar": false,
   "image_url": "images/Boelter-3400.jpeg",
-  "events": [
-   {
-    "title": "CS 201 | Hadi Daneshmand, University of Virginia",
-    "org": "Computer Science",
-    "url": "https://www.cs.ucla.edu/upcoming-events/cs-201-hadi-daneshmand-university-of-virginia/",
-    "date": "2026-12-03",
-    "start_time": "12:00 PM",
-    "end_time": "01:45 PM"
-   }
-  ]
+  "events": []
  },
  {
   "text": "BOELTER  3424",
@@ -2299,7 +2290,7 @@
      "type": "DIS 2A",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 33,
+     "enrolled": 32,
      "capacity": 35
     },
     {
@@ -2395,7 +2386,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 31,
+     "enrolled": 30,
      "capacity": 30
     }
    ],
@@ -2479,7 +2470,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 31,
+     "enrolled": 30,
      "capacity": 30
     }
    ],
@@ -5523,7 +5514,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 395,
+     "enrolled": 394,
      "capacity": 400
     },
     {
@@ -5623,7 +5614,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 395,
+     "enrolled": 394,
      "capacity": 400
     },
     {
@@ -10448,7 +10439,7 @@
      "type": "DIS 1K",
      "start_time": "05:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 35,
+     "enrolled": 34,
      "capacity": 35
     }
    ],
@@ -16090,7 +16081,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -16206,7 +16197,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -16437,7 +16428,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 129,
+     "enrolled": 128,
      "capacity": 130
     },
     {
@@ -16521,7 +16512,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 129,
+     "enrolled": 128,
      "capacity": 130
     },
     {
@@ -16835,7 +16826,7 @@
      "type": "DIS 1A",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 64,
+     "enrolled": 63,
      "capacity": 65
     },
     {
@@ -18586,7 +18577,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 63,
+     "enrolled": 62,
      "capacity": 65
     },
     {
@@ -18662,7 +18653,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 63,
+     "enrolled": 62,
      "capacity": 65
     },
     {
