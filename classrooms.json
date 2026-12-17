@@ -190,7 +190,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 73,
+     "enrolled": 72,
      "capacity": 80
     },
     {
@@ -216,7 +216,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 64,
+     "enrolled": 65,
      "capacity": 65
     },
     {
@@ -274,7 +274,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 73,
+     "enrolled": 72,
      "capacity": 80
     },
     {
@@ -292,7 +292,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 64,
+     "enrolled": 65,
      "capacity": 65
     },
     {
@@ -334,7 +334,7 @@
      "type": "DIS 1A",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 49,
+     "enrolled": 50,
      "capacity": 50
     },
     {
@@ -342,7 +342,7 @@
      "type": "DIS 1A",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 19,
+     "enrolled": 18,
      "capacity": 19
     },
     {
@@ -409,7 +409,7 @@
      "type": "LEC 1",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 40,
+     "enrolled": 41,
      "capacity": 50
     },
     {
@@ -467,7 +467,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 100,
+     "enrolled": 101,
      "capacity": 100
     },
     {
@@ -501,7 +501,7 @@
      "type": "LEC 1",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 40,
+     "enrolled": 41,
      "capacity": 50
     },
     {
@@ -551,7 +551,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 100,
+     "enrolled": 101,
      "capacity": 100
     },
     {
@@ -649,7 +649,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 124,
+     "enrolled": 123,
      "capacity": 0
     },
     {
@@ -665,8 +665,8 @@
      "type": "LEC 2",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 91,
-     "capacity": 90
+     "enrolled": 120,
+     "capacity": 120
     },
     {
      "course": "EC ENGR 131A",
@@ -715,7 +715,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 142,
+     "enrolled": 143,
      "capacity": 141
     },
     {
@@ -749,7 +749,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 124,
+     "enrolled": 123,
      "capacity": 0
     },
     {
@@ -765,8 +765,8 @@
      "type": "LEC 2",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 91,
-     "capacity": 90
+     "enrolled": 120,
+     "capacity": 120
     },
     {
      "course": "EC ENGR 131A",
@@ -815,7 +815,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 142,
+     "enrolled": 143,
      "capacity": 141
     },
     {
@@ -841,7 +841,7 @@
      "type": "SEM 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 65,
+     "enrolled": 66,
      "capacity": 150
     },
     {
@@ -1056,7 +1056,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 34,
+     "enrolled": 33,
      "capacity": 35
     },
     {
@@ -1080,7 +1080,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 20,
+     "enrolled": 22,
      "capacity": 20
     }
    ],
@@ -1156,7 +1156,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 34,
+     "enrolled": 33,
      "capacity": 35
     },
     {
@@ -1180,7 +1180,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 20,
+     "enrolled": 22,
      "capacity": 20
     }
    ],
@@ -1214,7 +1214,7 @@
      "type": "DIS 1D",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 22,
+     "enrolled": 21,
      "capacity": 0
     },
     {
@@ -1545,7 +1545,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 68,
+     "enrolled": 70,
      "capacity": 70
     },
     {
@@ -1561,7 +1561,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 90,
+     "enrolled": 88,
      "capacity": 90
     },
     {
@@ -1637,7 +1637,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 68,
+     "enrolled": 70,
      "capacity": 70
     },
     {
@@ -1653,7 +1653,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 90,
+     "enrolled": 88,
      "capacity": 90
     },
     {
@@ -1713,7 +1713,7 @@
      "type": "DIS 1A",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 52,
+     "enrolled": 53,
      "capacity": 53
     },
     {
@@ -1833,7 +1833,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 7,
+     "enrolled": 6,
      "capacity": 25
     },
     {
@@ -1863,12 +1863,12 @@
      "capacity": 30
     },
     {
-     "course": "EC ENGR 222",
+     "course": "PHYSCI 200",
      "type": "LEC 1",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 30,
-     "capacity": 30
+     "enrolled": 16,
+     "capacity": 28
     },
     {
      "course": "COM SCI M152A",
@@ -1917,7 +1917,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 7,
+     "enrolled": 6,
      "capacity": 25
     },
     {
@@ -1947,12 +1947,12 @@
      "capacity": 30
     },
     {
-     "course": "EC ENGR 222",
+     "course": "PHYSCI 200",
      "type": "LEC 1",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 30,
-     "capacity": 30
+     "enrolled": 16,
+     "capacity": 28
     },
     {
      "course": "COM SCI M152A",
@@ -2072,7 +2072,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 19,
+     "enrolled": 18,
      "capacity": 19
     },
     {
@@ -2138,7 +2138,7 @@
      "type": "DIS 1A",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 40,
+     "enrolled": 39,
      "capacity": 40
     },
     {
@@ -2188,7 +2188,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 19,
+     "enrolled": 18,
      "capacity": 19
     },
     {
@@ -2196,7 +2196,7 @@
      "type": "DIS 1A",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": 30
     },
     {
@@ -2204,7 +2204,7 @@
      "type": "DIS 1F",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 21,
+     "enrolled": 20,
      "capacity": 30
     },
     {
@@ -2262,7 +2262,7 @@
      "type": "DIS 1B",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 21,
+     "enrolled": 22,
      "capacity": 40
     },
     {
@@ -2270,7 +2270,7 @@
      "type": "DIS 4B",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 35,
+     "enrolled": 34,
      "capacity": 35
     },
     {
@@ -2486,7 +2486,7 @@
      "type": "DIS 1D",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 19,
+     "enrolled": 18,
      "capacity": 20
     },
     {
@@ -2528,7 +2528,7 @@
      "type": "DIS 2A",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 35
     },
     {
@@ -2872,7 +2872,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 9,
+     "enrolled": 8,
      "capacity": 40
     },
     {
@@ -2906,7 +2906,7 @@
      "type": "DIS 1E",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 31,
+     "enrolled": 30,
      "capacity": 35
     },
     {
@@ -2948,7 +2948,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 9,
+     "enrolled": 8,
      "capacity": 40
     },
     {
@@ -3138,7 +3138,7 @@
      "type": "DIS 1C",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 31,
+     "enrolled": 30,
      "capacity": 35
     },
     {
@@ -3150,12 +3150,12 @@
      "capacity": 30
     },
     {
-     "course": "PHYSCI 200",
+     "course": "EC ENGR 222",
      "type": "LEC 1",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 16,
-     "capacity": 28
+     "enrolled": 30,
+     "capacity": 30
     },
     {
      "course": "MECH&AE 231C",
@@ -3218,12 +3218,12 @@
      "capacity": 30
     },
     {
-     "course": "PHYSCI 200",
+     "course": "EC ENGR 222",
      "type": "LEC 1",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 16,
-     "capacity": 28
+     "enrolled": 30,
+     "capacity": 30
     },
     {
      "course": "MECH&AE 231C",
@@ -3280,7 +3280,7 @@
      "type": "DIS 1A",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 34,
+     "enrolled": 35,
      "capacity": 35
     },
     {
@@ -3288,7 +3288,7 @@
      "type": "DIS 1B",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 34,
+     "enrolled": 35,
      "capacity": 35
     }
    ],
@@ -3327,7 +3327,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 40,
+     "enrolled": 41,
      "capacity": 45
     },
     {
@@ -3411,7 +3411,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 40,
+     "enrolled": 41,
      "capacity": 45
     },
     {
@@ -3551,7 +3551,7 @@
      "type": "DIS 1A",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 35,
+     "enrolled": 34,
      "capacity": 37
     }
    ],
@@ -3606,7 +3606,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 22,
+     "enrolled": 23,
      "capacity": 35
     }
    ],
@@ -3616,7 +3616,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": 30
     },
     {
@@ -3632,7 +3632,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 35,
+     "enrolled": 34,
      "capacity": 37
     },
     {
@@ -3674,7 +3674,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 22,
+     "enrolled": 23,
      "capacity": 35
     },
     {
@@ -3692,7 +3692,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": 30
     },
     {
@@ -3708,7 +3708,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 35,
+     "enrolled": 34,
      "capacity": 37
     },
     {
@@ -3758,7 +3758,7 @@
      "type": "DIS 1A",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 34,
+     "enrolled": 33,
      "capacity": 35
     }
    ],
@@ -3837,7 +3837,7 @@
      "type": "DIS 2C",
      "start_time": "04:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 39,
+     "enrolled": 40,
      "capacity": 40
     },
     {
@@ -3845,7 +3845,7 @@
      "type": "DIS 2D",
      "start_time": "05:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 40,
+     "enrolled": 39,
      "capacity": 40
     }
    ],
@@ -3937,7 +3937,7 @@
      "type": "DIS 2C",
      "start_time": "04:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 39,
+     "enrolled": 40,
      "capacity": 40
     },
     {
@@ -3945,7 +3945,7 @@
      "type": "DIS 2D",
      "start_time": "05:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 40,
+     "enrolled": 39,
      "capacity": 40
     }
    ],
@@ -4006,7 +4006,7 @@
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
      "enrolled": 40,
-     "capacity": 38
+     "capacity": 40
     },
     {
      "course": "CH ENGR 108A",
@@ -4068,7 +4068,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": 30
     },
     {
@@ -4076,7 +4076,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 40,
+     "enrolled": 41,
      "capacity": 42
     }
    ],
@@ -4086,7 +4086,7 @@
      "type": "DIS 1A",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 23,
+     "enrolled": 24,
      "capacity": 40
     },
     {
@@ -4152,7 +4152,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": 30
     },
     {
@@ -4160,7 +4160,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 40,
+     "enrolled": 41,
      "capacity": 42
     }
    ],
@@ -4252,7 +4252,7 @@
      "type": "DIS 1A",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 40,
+     "enrolled": 41,
      "capacity": 42
     },
     {
@@ -4345,6 +4345,14 @@
    ],
    "Tuesday": [
     {
+     "course": "ENGR 1XP",
+     "type": "LAB 6",
+     "start_time": "12:00 PM",
+     "end_time": "01:50 PM",
+     "enrolled": 0,
+     "capacity": 8
+    },
+    {
      "course": "ASIAN 220A",
      "type": "SEM 1",
      "start_time": "03:00 PM",
@@ -4385,6 +4393,14 @@
      "type": "LAB 5",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
+     "enrolled": 0,
+     "capacity": 8
+    },
+    {
+     "course": "ENGR 1XP",
+     "type": "LAB 6",
+     "start_time": "12:00 PM",
+     "end_time": "01:50 PM",
      "enrolled": 0,
      "capacity": 8
     }
@@ -4763,8 +4779,8 @@
      "type": "DIS 1C",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 39,
-     "capacity": 37
+     "enrolled": 40,
+     "capacity": 40
     },
     {
      "course": "EC ENGR 115B",
@@ -4772,7 +4788,7 @@
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
      "enrolled": 40,
-     "capacity": 38
+     "capacity": 40
     },
     {
      "course": "BIOENGR 122",
@@ -5048,7 +5064,7 @@
      "type": "LEC 1",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 60,
+     "enrolled": 61,
      "capacity": 80
     },
     {
@@ -5082,7 +5098,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 58,
+     "enrolled": 59,
      "capacity": 80
     },
     {
@@ -5148,7 +5164,7 @@
      "type": "LEC 1",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 60,
+     "enrolled": 61,
      "capacity": 80
     },
     {
@@ -5190,7 +5206,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 58,
+     "enrolled": 59,
      "capacity": 80
     },
     {
@@ -5232,7 +5248,7 @@
      "type": "LEC 1",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 60,
+     "enrolled": 61,
      "capacity": 80
     },
     {
@@ -5310,7 +5326,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 197,
+     "enrolled": 196,
      "capacity": 395
     },
     {
@@ -5350,7 +5366,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 229,
+     "enrolled": 234,
      "capacity": 395
     },
     {
@@ -5376,7 +5392,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 290,
+     "enrolled": 289,
      "capacity": 401
     },
     {
@@ -5392,7 +5408,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 159,
+     "enrolled": 158,
      "capacity": 300
     },
     {
@@ -5426,7 +5442,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 197,
+     "enrolled": 196,
      "capacity": 395
     },
     {
@@ -5466,7 +5482,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 229,
+     "enrolled": 234,
      "capacity": 395
     },
     {
@@ -5492,7 +5508,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 290,
+     "enrolled": 289,
      "capacity": 401
     },
     {
@@ -5508,7 +5524,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 159,
+     "enrolled": 158,
      "capacity": 300
     },
     {
@@ -5542,7 +5558,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 197,
+     "enrolled": 196,
      "capacity": 395
     },
     {
@@ -5744,7 +5760,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 119,
+     "enrolled": 120,
      "capacity": 120
     },
     {
@@ -5802,7 +5818,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 149,
+     "enrolled": 150,
      "capacity": 150
     },
     {
@@ -5844,7 +5860,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 119,
+     "enrolled": 120,
      "capacity": 120
     },
     {
@@ -5868,7 +5884,7 @@
      "type": "LEC 1",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 125,
+     "enrolled": 127,
      "capacity": 170
     },
     {
@@ -5910,7 +5926,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 149,
+     "enrolled": 150,
      "capacity": 150
     },
     {
@@ -5944,7 +5960,7 @@
      "type": "LEC 1",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 77,
+     "enrolled": 78,
      "capacity": 92
     },
     {
@@ -5960,7 +5976,7 @@
      "type": "LEC 1",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 212,
+     "enrolled": 211,
      "capacity": 216
     }
    ],
@@ -6081,7 +6097,7 @@
      "type": "DIS 1C",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": 28
     }
    ],
@@ -6191,7 +6207,7 @@
      "type": "DIS 1F",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 32,
+     "enrolled": 31,
      "capacity": 34
     }
    ],
@@ -6469,7 +6485,7 @@
      "type": "SEM 1",
      "start_time": "02:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": 10
     },
     {
@@ -6973,7 +6989,7 @@
      "type": "LEC 1",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": 40
     },
     {
@@ -7081,7 +7097,7 @@
      "type": "LEC 1",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": 40
     },
     {
@@ -7197,7 +7213,7 @@
      "type": "LEC 1",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": 40
     }
    ],
@@ -7647,14 +7663,6 @@
    ],
    "Tuesday": [
     {
-     "course": "COMPTNG 16A",
-     "type": "DIS 1A",
-     "start_time": "09:00 AM",
-     "end_time": "09:50 AM",
-     "enrolled": 0,
-     "capacity": 0
-    },
-    {
      "course": "KOREA 2",
      "type": "LEC 2",
      "start_time": "11:00 AM",
@@ -7739,19 +7747,11 @@
    ],
    "Thursday": [
     {
-     "course": "COMPTNG 16A",
-     "type": "DIS 1A",
-     "start_time": "09:00 AM",
-     "end_time": "09:50 AM",
-     "enrolled": 0,
-     "capacity": 0
-    },
-    {
      "course": "ASIA AM 30",
      "type": "DIS 1F",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": 25
     },
     {
@@ -8104,7 +8104,7 @@
      "type": "DIS 1I",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": 20
     }
    ],
@@ -8146,7 +8146,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 213,
+     "enrolled": 215,
      "capacity": 216
     },
     {
@@ -8178,7 +8178,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 99,
+     "enrolled": 100,
      "capacity": 216
     }
    ],
@@ -8188,7 +8188,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 46,
+     "enrolled": 45,
      "capacity": 120
     },
     {
@@ -8204,7 +8204,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 126,
+     "enrolled": 124,
      "capacity": 200
     },
     {
@@ -8220,7 +8220,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "06:50 PM",
-     "enrolled": 180,
+     "enrolled": 179,
      "capacity": 180
     }
    ],
@@ -8230,7 +8230,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 213,
+     "enrolled": 215,
      "capacity": 216
     },
     {
@@ -8262,7 +8262,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 99,
+     "enrolled": 100,
      "capacity": 216
     }
    ],
@@ -8272,7 +8272,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 46,
+     "enrolled": 45,
      "capacity": 120
     },
     {
@@ -8288,7 +8288,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 126,
+     "enrolled": 124,
      "capacity": 200
     },
     {
@@ -8304,7 +8304,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "06:50 PM",
-     "enrolled": 180,
+     "enrolled": 179,
      "capacity": 180
     }
    ],
@@ -8407,7 +8407,7 @@
      "type": "SEM 1",
      "start_time": "12:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 15,
+     "enrolled": 16,
      "capacity": 20
     },
     {
@@ -8457,7 +8457,7 @@
      "type": "DIS 1A",
      "start_time": "04:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": 24
     }
    ],
@@ -8814,7 +8814,7 @@
      "type": "DIS 1A",
      "start_time": "08:00 AM",
      "end_time": "08:50 AM",
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": 25
     },
     {
@@ -8909,7 +8909,7 @@
      "type": "DIS 1H",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 30,
+     "enrolled": 29,
      "capacity": 30
     }
    ],
@@ -8919,7 +8919,7 @@
      "type": "DIS 2A",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 30,
+     "enrolled": 31,
      "capacity": 35
     },
     {
@@ -8977,7 +8977,7 @@
      "type": "SEM 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 24,
+     "enrolled": 26,
      "capacity": 40
     },
     {
@@ -8995,7 +8995,7 @@
      "type": "DIS 2A",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 30,
+     "enrolled": 31,
      "capacity": 35
     },
     {
@@ -9167,7 +9167,7 @@
      "type": "DIS 2B",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 32,
+     "enrolled": 33,
      "capacity": 33
     },
     {
@@ -9418,7 +9418,7 @@
      "type": "DIS 2E",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 30,
+     "enrolled": 29,
      "capacity": 34
     },
     {
@@ -9548,7 +9548,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 25,
+     "enrolled": 27,
      "capacity": 40
     },
     {
@@ -9606,7 +9606,7 @@
      "type": "DIS 2A",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 35,
+     "enrolled": 38,
      "capacity": 35
     }
    ],
@@ -9616,7 +9616,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 25,
+     "enrolled": 27,
      "capacity": 40
     },
     {
@@ -9666,7 +9666,7 @@
      "type": "DIS 2B",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 34,
+     "enrolled": 33,
      "capacity": 35
     },
     {
@@ -9708,7 +9708,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 25,
+     "enrolled": 27,
      "capacity": 40
     },
     {
@@ -9845,7 +9845,7 @@
      "type": "DIS 1A",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 34,
+     "enrolled": 33,
      "capacity": 35
     },
     {
@@ -10026,7 +10026,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 17,
+     "enrolled": 16,
      "capacity": 40
     },
     {
@@ -10050,7 +10050,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 35,
+     "enrolled": 36,
      "capacity": 40
     }
    ],
@@ -10060,8 +10060,8 @@
      "type": "DIS 1A",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 28,
-     "capacity": 28
+     "enrolled": 29,
+     "capacity": 29
     },
     {
      "course": "HIST 174F",
@@ -10110,7 +10110,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 17,
+     "enrolled": 16,
      "capacity": 40
     },
     {
@@ -10134,7 +10134,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 35,
+     "enrolled": 36,
      "capacity": 40
     },
     {
@@ -10308,7 +10308,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 9,
+     "enrolled": 8,
      "capacity": 0
     },
     {
@@ -10384,7 +10384,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 9,
+     "enrolled": 8,
      "capacity": 0
     },
     {
@@ -10400,7 +10400,7 @@
      "type": "LAB 1F",
      "start_time": "05:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 41,
+     "enrolled": 42,
      "capacity": 43
     }
    ],
@@ -10699,7 +10699,7 @@
      "type": "DIS 1G",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 31,
+     "enrolled": 32,
      "capacity": 40
     },
     {
@@ -10787,7 +10787,7 @@
      "type": "DIS 1J",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 33,
+     "enrolled": 32,
      "capacity": 33
     },
     {
@@ -10871,7 +10871,7 @@
      "type": "DIS 1A",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": 20
     },
     {
@@ -10969,7 +10969,7 @@
      "type": "LAB 1I",
      "start_time": "05:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 36,
+     "enrolled": 35,
      "capacity": 43
     }
    ],
@@ -11003,7 +11003,7 @@
      "type": "LAB 1D",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 15,
+     "enrolled": 16,
      "capacity": 22
     },
     {
@@ -11934,7 +11934,7 @@
      "type": "DIS 1D",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 25,
+     "enrolled": 24,
      "capacity": 23
     }
    ],
@@ -12582,7 +12582,7 @@
      "type": "DIS 1D",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 29,
+     "enrolled": 28,
      "capacity": 35
     },
     {
@@ -12691,7 +12691,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 158,
+     "enrolled": 159,
      "capacity": 159
     },
     {
@@ -12765,7 +12765,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "06:15 PM",
-     "enrolled": 149,
+     "enrolled": 150,
      "capacity": 150
     }
    ],
@@ -12783,7 +12783,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 158,
+     "enrolled": 159,
      "capacity": 159
     },
     {
@@ -12857,7 +12857,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "06:15 PM",
-     "enrolled": 149,
+     "enrolled": 150,
      "capacity": 150
     }
    ],
@@ -12942,7 +12942,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 58,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -12950,7 +12950,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 42,
+     "enrolled": 43,
      "capacity": 50
     }
    ],
@@ -12976,7 +12976,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 59,
+     "enrolled": 60,
      "capacity": 60
     },
     {
@@ -13000,7 +13000,7 @@
      "type": "DIS 080A",
      "start_time": "05:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": 75
     }
    ],
@@ -13034,7 +13034,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 58,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -13050,7 +13050,7 @@
      "type": "SEM 1",
      "start_time": "05:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 72,
+     "enrolled": 73,
      "capacity": 75
     }
    ],
@@ -13076,7 +13076,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 59,
+     "enrolled": 60,
      "capacity": 60
     },
     {
@@ -13178,7 +13178,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 296,
+     "enrolled": 298,
      "capacity": 300
     },
     {
@@ -13260,7 +13260,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 288,
+     "enrolled": 287,
      "capacity": 288
     },
     {
@@ -13268,7 +13268,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 219,
+     "enrolled": 217,
      "capacity": 325
     },
     {
@@ -13294,7 +13294,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 296,
+     "enrolled": 298,
      "capacity": 300
     },
     {
@@ -13376,7 +13376,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 288,
+     "enrolled": 287,
      "capacity": 288
     },
     {
@@ -13384,7 +13384,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 219,
+     "enrolled": 217,
      "capacity": 325
     },
     {
@@ -13402,7 +13402,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 296,
+     "enrolled": 298,
      "capacity": 300
     }
    ],
@@ -13700,7 +13700,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 71,
+     "enrolled": 72,
      "capacity": 100
     },
     {
@@ -13784,7 +13784,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 71,
+     "enrolled": 72,
      "capacity": 100
     },
     {
@@ -13939,7 +13939,7 @@
      "type": "DIS 1E",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": 30
     },
     {
@@ -13947,7 +13947,7 @@
      "type": "DIS 1F",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": 30
     },
     {
@@ -13955,7 +13955,7 @@
      "type": "DIS 1I",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": 30
     },
     {
@@ -14210,7 +14210,7 @@
      "type": "DIS 1D",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 26,
+     "enrolled": 28,
      "capacity": 33
     },
     {
@@ -14334,7 +14334,7 @@
      "type": "DIS 1K",
      "start_time": "04:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 31,
+     "enrolled": 32,
      "capacity": 33
     }
    ],
@@ -14352,7 +14352,7 @@
      "type": "DIS 1E",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 51,
+     "enrolled": 52,
      "capacity": 53
     },
     {
@@ -14465,7 +14465,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 37,
+     "enrolled": 36,
      "capacity": 60
     },
     {
@@ -14473,7 +14473,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": 40
     },
     {
@@ -14549,7 +14549,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 37,
+     "enrolled": 36,
      "capacity": 60
     },
     {
@@ -14557,7 +14557,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": 40
     },
     {
@@ -14581,7 +14581,7 @@
      "type": "DIS 1A",
      "start_time": "04:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 32,
+     "enrolled": 33,
      "capacity": 33
     },
     {
@@ -14631,7 +14631,7 @@
      "type": "DIS 080A",
      "start_time": "05:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": 80
     }
    ],
@@ -14649,7 +14649,7 @@
      "type": "DIS 1A",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 60,
+     "enrolled": 62,
      "capacity": 60
     },
     {
@@ -14657,7 +14657,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": 40
     },
     {
@@ -14748,7 +14748,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 58,
+     "enrolled": 56,
      "capacity": 60
     }
    ],
@@ -14824,7 +14824,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 58,
+     "enrolled": 56,
      "capacity": 60
     }
    ],
@@ -15228,7 +15228,7 @@
      "type": "DIS 1A",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 30,
+     "enrolled": 29,
      "capacity": 30
     },
     {
@@ -15741,7 +15741,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 200,
+     "enrolled": 201,
      "capacity": 250
     },
     {
@@ -15765,7 +15765,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 169,
+     "enrolled": 168,
      "capacity": 180
     },
     {
@@ -15781,7 +15781,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 239,
+     "enrolled": 240,
      "capacity": 240
     },
     {
@@ -15823,7 +15823,7 @@
      "type": "LEC 2",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 99,
+     "enrolled": 98,
      "capacity": 180
     },
     {
@@ -15849,7 +15849,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 200,
+     "enrolled": 201,
      "capacity": 250
     },
     {
@@ -15873,7 +15873,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 169,
+     "enrolled": 168,
      "capacity": 180
     },
     {
@@ -15889,7 +15889,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 239,
+     "enrolled": 240,
      "capacity": 240
     },
     {
@@ -15931,7 +15931,7 @@
      "type": "LEC 2",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 99,
+     "enrolled": 98,
      "capacity": 180
     },
     {
@@ -15957,7 +15957,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 200,
+     "enrolled": 201,
      "capacity": 250
     },
     {
@@ -16031,7 +16031,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -16071,7 +16071,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -16123,7 +16123,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -16163,7 +16163,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -16338,7 +16338,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 198,
+     "enrolled": 197,
      "capacity": 240
     },
     {
@@ -16378,7 +16378,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 192,
+     "enrolled": 190,
      "capacity": 210
     },
     {
@@ -16386,7 +16386,7 @@
      "type": "LEC 2",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 144,
+     "enrolled": 143,
      "capacity": 140
     },
     {
@@ -16404,7 +16404,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 148,
+     "enrolled": 149,
      "capacity": 162
     },
     {
@@ -16412,7 +16412,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 195,
+     "enrolled": 196,
      "capacity": 240
     },
     {
@@ -16436,7 +16436,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 152,
+     "enrolled": 151,
      "capacity": 151
     },
     {
@@ -16462,7 +16462,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 198,
+     "enrolled": 197,
      "capacity": 240
     },
     {
@@ -16502,7 +16502,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 192,
+     "enrolled": 190,
      "capacity": 210
     },
     {
@@ -16510,7 +16510,7 @@
      "type": "LEC 2",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 144,
+     "enrolled": 143,
      "capacity": 140
     },
     {
@@ -16528,7 +16528,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 148,
+     "enrolled": 149,
      "capacity": 162
     },
     {
@@ -16536,7 +16536,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 195,
+     "enrolled": 196,
      "capacity": 240
     },
     {
@@ -16560,7 +16560,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 152,
+     "enrolled": 151,
      "capacity": 151
     },
     {
@@ -16586,7 +16586,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 198,
+     "enrolled": 197,
      "capacity": 240
     },
     {
@@ -16626,7 +16626,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 192,
+     "enrolled": 190,
      "capacity": 210
     },
     {
@@ -16634,7 +16634,7 @@
      "type": "LEC 2",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 144,
+     "enrolled": 143,
      "capacity": 140
     }
    ],
@@ -16712,7 +16712,7 @@
      "type": "LEC 2",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 85,
+     "enrolled": 86,
      "capacity": 100
     }
    ],
@@ -16747,7 +16747,7 @@
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
      "enrolled": 117,
-     "capacity": 120
+     "capacity": 125
     },
     {
      "course": "COM SCI 143",
@@ -16796,7 +16796,7 @@
      "type": "LEC 2",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 85,
+     "enrolled": 86,
      "capacity": 100
     }
    ],
@@ -16831,7 +16831,7 @@
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
      "enrolled": 117,
-     "capacity": 120
+     "capacity": 125
     },
     {
      "course": "COM SCI 143",
@@ -16972,7 +16972,7 @@
      "type": "LEC 2",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 62,
+     "enrolled": 63,
      "capacity": 63
     },
     {
@@ -16996,7 +16996,7 @@
      "type": "SEM 1",
      "start_time": "03:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 22,
+     "enrolled": 23,
      "capacity": 45
     },
     {
@@ -17038,7 +17038,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 59,
+     "enrolled": 60,
      "capacity": 60
     },
     {
@@ -17064,7 +17064,7 @@
      "type": "LEC 2",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 62,
+     "enrolled": 63,
      "capacity": 63
     },
     {
@@ -17130,7 +17130,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 59,
+     "enrolled": 60,
      "capacity": 60
     },
     {
@@ -17988,7 +17988,7 @@
      "type": "LEC 080",
      "start_time": "06:00 PM",
      "end_time": "08:50 PM",
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": 75
     }
    ],
@@ -18030,7 +18030,7 @@
      "type": "DIS 1G",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 19,
+     "enrolled": 18,
      "capacity": 20
     },
     {
@@ -18162,7 +18162,7 @@
      "type": "DIS 1A",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 50,
+     "enrolled": 52,
      "capacity": 60
     },
     {
@@ -18410,7 +18410,7 @@
      "type": "DIS 1A",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 10,
+     "enrolled": 9,
      "capacity": 40
     },
     {
@@ -18468,7 +18468,7 @@
      "type": "DIS 1C",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 23,
+     "enrolled": 24,
      "capacity": 40
     },
     {
@@ -18492,7 +18492,7 @@
      "type": "DIS 1E",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 30,
+     "enrolled": 29,
      "capacity": 30
     },
     {
@@ -18585,7 +18585,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 58,
+     "enrolled": 57,
      "capacity": 64
     },
     {
@@ -18651,7 +18651,7 @@
      "type": "DIS 1D",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 51,
+     "enrolled": 50,
      "capacity": 53
     },
     {
@@ -18677,7 +18677,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 58,
+     "enrolled": 57,
      "capacity": 64
     },
     {
@@ -18717,7 +18717,7 @@
      "type": "SEM 1",
      "start_time": "06:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 34,
+     "enrolled": 35,
      "capacity": 65
     }
    ],
@@ -19019,7 +19019,7 @@
      "type": "DIS 2B",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 37,
+     "enrolled": 38,
      "capacity": 40
     },
     {
@@ -19250,7 +19250,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 163,
+     "enrolled": 162,
      "capacity": 225
     },
     {
@@ -19274,7 +19274,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 289,
+     "enrolled": 288,
      "capacity": 325
     },
     {
@@ -19282,7 +19282,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 249,
+     "enrolled": 250,
      "capacity": 250
     },
     {
@@ -19290,7 +19290,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 180,
+     "enrolled": 179,
      "capacity": 180
     },
     {
@@ -19298,7 +19298,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "06:15 PM",
-     "enrolled": 371,
+     "enrolled": 372,
      "capacity": 402
     }
    ],
@@ -19308,7 +19308,7 @@
      "type": "LEC 2",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 309,
+     "enrolled": 310,
      "capacity": 325
     },
     {
@@ -19366,7 +19366,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 163,
+     "enrolled": 162,
      "capacity": 225
     },
     {
@@ -19390,7 +19390,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 289,
+     "enrolled": 288,
      "capacity": 325
     },
     {
@@ -19398,7 +19398,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 249,
+     "enrolled": 250,
      "capacity": 250
     },
     {
@@ -19406,7 +19406,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 180,
+     "enrolled": 179,
      "capacity": 180
     },
     {
@@ -19414,7 +19414,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "06:15 PM",
-     "enrolled": 371,
+     "enrolled": 372,
      "capacity": 402
     }
    ],
@@ -19424,7 +19424,7 @@
      "type": "LEC 2",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 309,
+     "enrolled": 310,
      "capacity": 325
     },
     {
@@ -19482,7 +19482,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 335,
+     "enrolled": 334,
      "capacity": 360
     }
    ],
@@ -19543,7 +19543,7 @@
      "type": "DIS 1",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": 18
     },
     {
@@ -19627,7 +19627,7 @@
      "type": "DIS 1C",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 16,
+     "enrolled": 15,
      "capacity": 20
     },
     {
@@ -19635,7 +19635,7 @@
      "type": "DIS 1",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": 18
     },
     {
@@ -19767,7 +19767,7 @@
      "type": "DIS 1",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": 18
     },
     {
@@ -19832,7 +19832,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 119,
+     "enrolled": 120,
      "capacity": 120
     },
     {
@@ -19856,7 +19856,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 116,
+     "enrolled": 115,
      "capacity": 120
     },
     {
@@ -19864,7 +19864,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 72,
+     "enrolled": 71,
      "capacity": 120
     },
     {
@@ -19932,7 +19932,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 119,
+     "enrolled": 120,
      "capacity": 120
     },
     {
@@ -19956,7 +19956,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 116,
+     "enrolled": 115,
      "capacity": 120
     },
     {
@@ -19964,7 +19964,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 72,
+     "enrolled": 71,
      "capacity": 120
     },
     {
@@ -20032,7 +20032,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 119,
+     "enrolled": 120,
      "capacity": 120
     },
     {
@@ -20056,7 +20056,7 @@
      "type": "LAB 2A",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     }
    ],
@@ -20144,7 +20144,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 15,
+     "enrolled": 14,
      "capacity": 22
     },
     {
@@ -20244,7 +20244,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 15,
+     "enrolled": 14,
      "capacity": 22
     },
     {
@@ -20310,7 +20310,7 @@
      "type": "DIS 1F",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 7,
+     "enrolled": 6,
      "capacity": 20
     }
    ],
@@ -20572,7 +20572,7 @@
      "type": "LAB 1A",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 60,
+     "enrolled": 58,
      "capacity": 60
     }
    ],
@@ -20672,7 +20672,7 @@
      "type": "LEC 1",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 118,
+     "enrolled": 119,
      "capacity": 120
     },
     {
@@ -20714,7 +20714,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 88,
+     "enrolled": 89,
      "capacity": 120
     },
     {
@@ -20764,7 +20764,7 @@
      "type": "LEC 1",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 118,
+     "enrolled": 119,
      "capacity": 120
     },
     {
@@ -20806,7 +20806,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 88,
+     "enrolled": 89,
      "capacity": 120
     },
     {
@@ -21094,7 +21094,7 @@
      "type": "DIS 1D",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": 22
     },
     {
@@ -21102,7 +21102,7 @@
      "type": "SEM 1",
      "start_time": "11:00 AM",
      "end_time": "12:50 PM",
-     "enrolled": 4,
+     "enrolled": 6,
      "capacity": 20
     }
    ],
@@ -21149,8 +21149,8 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 20,
-     "capacity": 20
+     "enrolled": 21,
+     "capacity": 21
     },
     {
      "course": "CH ENGR 107",
@@ -21165,7 +21165,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 110,
+     "enrolled": 112,
      "capacity": 120
     }
    ],
@@ -21225,8 +21225,8 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 20,
-     "capacity": 20
+     "enrolled": 21,
+     "capacity": 21
     },
     {
      "course": "CH ENGR 107",
@@ -21241,7 +21241,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 110,
+     "enrolled": 112,
      "capacity": 120
     }
    ],
@@ -21575,7 +21575,7 @@
      "type": "LEC 2",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": 25
     },
     {
@@ -21667,7 +21667,7 @@
      "type": "LEC 2",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": 25
     },
     {
@@ -21807,7 +21807,7 @@
      "type": "LEC 2",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": 25
     },
     {
@@ -21899,7 +21899,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 47,
+     "enrolled": 46,
      "capacity": 60
     },
     {
@@ -21983,7 +21983,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 47,
+     "enrolled": 46,
      "capacity": 60
     },
     {
@@ -22057,7 +22057,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "06:15 PM",
-     "enrolled": 16,
+     "enrolled": 20,
      "capacity": 63
     }
    ],
@@ -22075,7 +22075,7 @@
      "type": "DIS 3E",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 10,
+     "enrolled": 8,
      "capacity": 55
     },
     {
@@ -22309,7 +22309,7 @@
      "type": "DIS 1B",
      "start_time": "06:00 PM",
      "end_time": "06:50 PM",
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": 20
     },
     {
@@ -22938,7 +22938,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 20
     },
     {
@@ -23012,7 +23012,7 @@
      "type": "DIS 1A",
      "start_time": "04:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": 20
     }
    ],
@@ -23030,7 +23030,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 20
     },
     {
@@ -23120,7 +23120,7 @@
      "type": "DIS 1F",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 7,
+     "enrolled": 5,
      "capacity": 25
     }
    ],
@@ -23217,7 +23217,7 @@
      "type": "TUT 1",
      "start_time": "04:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": 0
     }
    ],
@@ -23246,7 +23246,7 @@
      "type": "SEM 1",
      "start_time": "09:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 4,
+     "enrolled": 5,
      "capacity": 15
     }
    ],
@@ -23314,7 +23314,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 16,
+     "enrolled": 15,
      "capacity": 18
     }
    ],
@@ -23414,7 +23414,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 16,
+     "enrolled": 15,
      "capacity": 18
     }
    ],
@@ -24097,7 +24097,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 97,
+     "enrolled": 98,
      "capacity": 100
     },
     {
@@ -24181,7 +24181,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 97,
+     "enrolled": 98,
      "capacity": 100
     },
     {
@@ -24308,8 +24308,8 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 88,
-     "capacity": 88
+     "enrolled": 90,
+     "capacity": 90
     },
     {
      "course": "ECON 122",
@@ -24384,8 +24384,8 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 88,
-     "capacity": 88
+     "enrolled": 90,
+     "capacity": 90
     },
     {
      "course": "ECON 122",
@@ -24445,14 +24445,14 @@
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
      "enrolled": 57,
-     "capacity": 60
+     "capacity": 62
     },
     {
      "course": "CHEM 268",
      "type": "SEM 1",
      "start_time": "03:30 PM",
      "end_time": "06:20 PM",
-     "enrolled": 54,
+     "enrolled": 58,
      "capacity": 100
     }
    ],
@@ -24612,8 +24612,8 @@
      "type": "DIS 1C",
      "start_time": "04:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 28,
-     "capacity": 28
+     "enrolled": 30,
+     "capacity": 30
     },
     {
      "course": "ECON 442B",
@@ -24646,7 +24646,7 @@
      "type": "DIS 1C",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 20
     },
     {
@@ -24738,7 +24738,7 @@
      "type": "DIS 1A",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 30,
+     "enrolled": 29,
      "capacity": 30
     },
     {
@@ -24932,7 +24932,7 @@
      "type": "SEM 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": 15
     },
     {
@@ -25108,7 +25108,7 @@
      "type": "DIS 1F",
      "start_time": "08:00 AM",
      "end_time": "08:50 AM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 24
     },
     {
@@ -25384,7 +25384,7 @@
      "type": "SEM 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 12,
+     "enrolled": 13,
      "capacity": 20
     },
     {
@@ -25770,7 +25770,7 @@
      "type": "DIS 1D",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 6,
+     "enrolled": 0,
      "capacity": 0
     },
     {
@@ -25778,7 +25778,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 0
     },
     {
@@ -25828,7 +25828,7 @@
      "type": "DIS 1C",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": 20
     },
     {
@@ -25862,7 +25862,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 209,
+     "enrolled": 210,
      "capacity": 210
     },
     {
@@ -25970,7 +25970,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 209,
+     "enrolled": 210,
      "capacity": 210
     },
     {
@@ -26078,7 +26078,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 209,
+     "enrolled": 210,
      "capacity": 210
     },
     {
@@ -26424,7 +26424,7 @@
      "type": "DIS 1C",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 16,
+     "enrolled": 17,
      "capacity": 20
     },
     {
@@ -26432,7 +26432,7 @@
      "type": "SEM 1",
      "start_time": "05:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 15,
+     "enrolled": 14,
      "capacity": 15
     }
    ],
@@ -26666,7 +26666,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 21,
+     "enrolled": 22,
      "capacity": 70
     }
    ],
@@ -26752,7 +26752,7 @@
      "type": "LEC 3",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": 20
     },
     {
@@ -26836,7 +26836,7 @@
      "type": "LEC 3",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": 20
     },
     {
@@ -27158,7 +27158,7 @@
      "type": "DIS 1I",
      "start_time": "07:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": 20
     }
    ],
@@ -27344,7 +27344,7 @@
      "type": "SEM 1",
      "start_time": "02:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 28,
+     "enrolled": 27,
      "capacity": 25
     },
     {
@@ -27499,7 +27499,7 @@
      "type": "SEM 1",
      "start_time": "12:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 8,
+     "enrolled": 9,
      "capacity": 10
     },
     {
@@ -27809,7 +27809,7 @@
      "type": "DIS 1J",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 22,
+     "enrolled": 21,
      "capacity": 20
     },
     {
@@ -27953,8 +27953,8 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 119,
-     "capacity": 113
+     "enrolled": 120,
+     "capacity": 120
     },
     {
      "course": "MCD BIO 60",
@@ -28003,8 +28003,8 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 118,
-     "capacity": 115
+     "enrolled": 120,
+     "capacity": 120
     },
     {
      "course": "ENGL 10C",
@@ -28019,7 +28019,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 51,
+     "enrolled": 50,
      "capacity": 50
     },
     {
@@ -28053,8 +28053,8 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 119,
-     "capacity": 113
+     "enrolled": 120,
+     "capacity": 120
     },
     {
      "course": "MCD BIO 60",
@@ -28103,8 +28103,8 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 118,
-     "capacity": 115
+     "enrolled": 120,
+     "capacity": 120
     },
     {
      "course": "ENGL 10C",
@@ -28119,7 +28119,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 51,
+     "enrolled": 50,
      "capacity": 50
     },
     {
@@ -28215,7 +28215,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 150,
+     "enrolled": 149,
      "capacity": 150
     },
     {
@@ -28307,7 +28307,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 150,
+     "enrolled": 149,
      "capacity": 150
     },
     {
@@ -28399,7 +28399,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 150,
+     "enrolled": 149,
      "capacity": 150
     },
     {
@@ -28510,7 +28510,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 106,
+     "enrolled": 107,
      "capacity": 120
     },
     {
@@ -28534,7 +28534,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 53,
+     "enrolled": 54,
      "capacity": 60
     },
     {
@@ -28618,7 +28618,7 @@
      "type": "LEC 1",
      "start_time": "09:30 AM",
      "end_time": "10:45 AM",
-     "enrolled": 106,
+     "enrolled": 107,
      "capacity": 120
     },
     {
@@ -28692,7 +28692,7 @@
      "type": "DIS 2B",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 55,
+     "enrolled": 56,
      "capacity": 56
     },
     {
@@ -28897,7 +28897,7 @@
      "type": "SEM 2",
      "start_time": "01:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 11,
+     "enrolled": 13,
      "capacity": 20
     }
    ],
@@ -28939,7 +28939,7 @@
      "type": "DIS 1E",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": 20
     },
     {
@@ -29005,7 +29005,7 @@
      "type": "SEM 1",
      "start_time": "01:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": 20
     },
     {
@@ -29426,7 +29426,7 @@
      "type": "SEM 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": 65
     }
    ],
@@ -29733,7 +29733,7 @@
      "type": "DIS 1E",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 12,
+     "enrolled": 13,
      "capacity": 30
     },
     {
@@ -30671,7 +30671,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 87,
+     "enrolled": 89,
      "capacity": 90
     },
     {
@@ -30695,7 +30695,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 323,
+     "enrolled": 324,
      "capacity": 324
     },
     {
@@ -30753,7 +30753,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 360,
+     "enrolled": 359,
      "capacity": 360
     },
     {
@@ -30787,7 +30787,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 87,
+     "enrolled": 89,
      "capacity": 90
     },
     {
@@ -30811,7 +30811,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 323,
+     "enrolled": 324,
      "capacity": 324
     },
     {
@@ -30869,7 +30869,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 360,
+     "enrolled": 359,
      "capacity": 360
     },
     {
@@ -31008,7 +31008,7 @@
      "type": "DIS 1C",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": 20
     },
     {
@@ -31066,7 +31066,7 @@
      "type": "DIS 1K",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 20
     },
     {
@@ -31962,7 +31962,7 @@
      "type": "DIS 1J",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": 24
     },
     {
@@ -32320,7 +32320,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 59,
+     "enrolled": 61,
      "capacity": 140
     },
     {
@@ -32344,7 +32344,7 @@
      "type": "SEM 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 40,
+     "enrolled": 41,
      "capacity": 100
     },
     {
@@ -32444,7 +32444,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 59,
+     "enrolled": 61,
      "capacity": 140
     },
     {
@@ -32560,7 +32560,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 59,
+     "enrolled": 61,
      "capacity": 140
     },
     {
@@ -32622,7 +32622,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 10,
+     "enrolled": 9,
      "capacity": 40
     },
     {
@@ -32688,7 +32688,7 @@
      "type": "DIS 2A",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 33,
+     "enrolled": 34,
      "capacity": 35
     },
     {
@@ -32730,7 +32730,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 10,
+     "enrolled": 9,
      "capacity": 40
     },
     {
@@ -32820,7 +32820,7 @@
      "type": "DIS 2B",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 13,
+     "enrolled": 14,
      "capacity": 35
     },
     {
@@ -32862,7 +32862,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 10,
+     "enrolled": 9,
      "capacity": 40
     },
     {
@@ -33007,7 +33007,7 @@
      "type": "DIS 2C",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 7,
+     "enrolled": 8,
      "capacity": 35
     },
     {
@@ -33131,7 +33131,7 @@
      "type": "DIS 1B",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 32,
+     "enrolled": 33,
      "capacity": 35
     },
     {
@@ -33147,7 +33147,7 @@
      "type": "DIS 2D",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 3,
+     "enrolled": 5,
      "capacity": 35
     },
     {
@@ -33229,7 +33229,7 @@
      "type": "DIS 2B",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 39,
+     "enrolled": 38,
      "capacity": 40
     }
    ],
@@ -33326,7 +33326,7 @@
      "type": "DIS 2E",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 1,
+     "enrolled": 0,
      "capacity": 0
     },
     {
@@ -33434,7 +33434,7 @@
      "type": "DIS 1D",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 16,
+     "enrolled": 15,
      "capacity": 35
     },
     {
@@ -33450,7 +33450,7 @@
      "type": "DIS 2F",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 2,
+     "enrolled": 0,
      "capacity": 0
     },
     {
@@ -33621,7 +33621,7 @@
      "type": "DIS 4B",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 39,
+     "enrolled": 40,
      "capacity": 40
     },
     {
@@ -33769,7 +33769,7 @@
      "type": "DIS 4B",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 39,
+     "enrolled": 40,
      "capacity": 40
     },
     {
@@ -34185,7 +34185,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 10,
+     "enrolled": 11,
      "capacity": 30
     },
     {
@@ -34217,7 +34217,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 31,
+     "enrolled": 32,
      "capacity": 35
     },
     {
@@ -34301,7 +34301,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 10,
+     "enrolled": 11,
      "capacity": 30
     },
     {
@@ -34341,7 +34341,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 31,
+     "enrolled": 32,
      "capacity": 35
     },
     {
@@ -34359,7 +34359,7 @@
      "type": "DIS 1D",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 34,
+     "enrolled": 35,
      "capacity": 35
     },
     {
@@ -34417,7 +34417,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 10,
+     "enrolled": 11,
      "capacity": 30
     },
     {
@@ -35075,14 +35075,6 @@
     },
     {
      "course": "COMPTNG 10A",
-     "type": "LEC 2",
-     "start_time": "11:00 AM",
-     "end_time": "11:50 AM",
-     "enrolled": 0,
-     "capacity": 0
-    },
-    {
-     "course": "COMPTNG 10A",
      "type": "LEC 3",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
@@ -35199,14 +35191,6 @@
     },
     {
      "course": "COMPTNG 10A",
-     "type": "LEC 2",
-     "start_time": "11:00 AM",
-     "end_time": "11:50 AM",
-     "enrolled": 0,
-     "capacity": 0
-    },
-    {
-     "course": "COMPTNG 10A",
      "type": "LEC 3",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
@@ -35320,14 +35304,6 @@
      "end_time": "10:50 AM",
      "enrolled": 70,
      "capacity": 70
-    },
-    {
-     "course": "COMPTNG 10A",
-     "type": "LEC 2",
-     "start_time": "11:00 AM",
-     "end_time": "11:50 AM",
-     "enrolled": 0,
-     "capacity": 0
     },
     {
      "course": "COMPTNG 10A",
@@ -35562,7 +35538,7 @@
      "type": "DIS 1C",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 29,
+     "enrolled": 28,
      "capacity": 30
     },
     {
@@ -35725,7 +35701,7 @@
      "type": "SEM 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": 23
     }
    ],
@@ -35880,7 +35856,7 @@
      "type": "LAB 1A",
      "start_time": "10:00 AM",
      "end_time": "01:50 PM",
-     "enrolled": 20,
+     "enrolled": 22,
      "capacity": 20
     },
     {
@@ -35906,7 +35882,7 @@
      "type": "DIS 1F",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 26,
+     "enrolled": 27,
      "capacity": 27
     },
     {
@@ -36663,7 +36639,7 @@
      "type": "DIS 1B",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 17,
+     "enrolled": 16,
      "capacity": 40
     },
     {
@@ -36679,7 +36655,7 @@
      "type": "DIS 1D",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 15,
+     "enrolled": 17,
      "capacity": 40
     },
     {
@@ -36787,7 +36763,7 @@
      "type": "DIS 1B",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 17,
+     "enrolled": 16,
      "capacity": 40
     },
     {
@@ -36803,7 +36779,7 @@
      "type": "DIS 1D",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 15,
+     "enrolled": 17,
      "capacity": 40
     },
     {
@@ -37052,7 +37028,7 @@
      "type": "DIS 1B",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": 20
     },
     {
@@ -37102,7 +37078,7 @@
      "type": "DIS 1L",
      "start_time": "08:00 AM",
      "end_time": "08:50 AM",
-     "enrolled": 9,
+     "enrolled": 10,
      "capacity": 20
     },
     {
@@ -37134,7 +37110,7 @@
      "type": "DIS 1E",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 22,
+     "enrolled": 23,
      "capacity": 22
     }
    ],
@@ -37500,7 +37476,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 64,
+     "enrolled": 65,
      "capacity": 160
     },
     {
@@ -37564,7 +37540,7 @@
      "type": "LEC 4",
      "start_time": "05:00 PM",
      "end_time": "06:15 PM",
-     "enrolled": 159,
+     "enrolled": 160,
      "capacity": 160
     }
    ],
@@ -37574,7 +37550,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 188,
+     "enrolled": 187,
      "capacity": 188
     },
     {
@@ -37614,7 +37590,7 @@
      "type": "LEC 1",
      "start_time": "06:30 PM",
      "end_time": "07:45 PM",
-     "enrolled": 180,
+     "enrolled": 179,
      "capacity": 180
     }
    ],
@@ -37624,7 +37600,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 64,
+     "enrolled": 65,
      "capacity": 160
     },
     {
@@ -37688,7 +37664,7 @@
      "type": "LEC 4",
      "start_time": "05:00 PM",
      "end_time": "06:15 PM",
-     "enrolled": 159,
+     "enrolled": 160,
      "capacity": 160
     }
    ],
@@ -37698,7 +37674,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 188,
+     "enrolled": 187,
      "capacity": 188
     },
     {
@@ -37738,7 +37714,7 @@
      "type": "LEC 1",
      "start_time": "06:30 PM",
      "end_time": "07:45 PM",
-     "enrolled": 180,
+     "enrolled": 179,
      "capacity": 180
     }
    ],
@@ -37748,7 +37724,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 64,
+     "enrolled": 65,
      "capacity": 160
     },
     {
@@ -37933,7 +37909,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 81,
+     "enrolled": 82,
      "capacity": 120
     },
     {
@@ -37941,7 +37917,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 89,
+     "enrolled": 88,
      "capacity": 90
     },
     {
@@ -38031,7 +38007,7 @@
      "type": "SEM 1",
      "start_time": "03:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": 70
     },
     {
@@ -38065,7 +38041,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 81,
+     "enrolled": 82,
      "capacity": 120
     },
     {
@@ -38073,7 +38049,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 89,
+     "enrolled": 88,
      "capacity": 90
     },
     {
@@ -38246,7 +38222,7 @@
      "type": "SEM 2",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": 25
     },
     {
@@ -38394,7 +38370,7 @@
      "type": "SEM 2",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": 25
     },
     {
@@ -38542,7 +38518,7 @@
      "type": "SEM 2",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 24,
+     "enrolled": 23,
      "capacity": 25
     },
     {
@@ -38702,7 +38678,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 16,
+     "enrolled": 15,
      "capacity": 20
     },
     {
@@ -38802,7 +38778,7 @@
      "type": "DIS 1A",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 45,
+     "enrolled": 44,
      "capacity": 45
     },
     {
@@ -38842,7 +38818,7 @@
      "type": "DIS 1C",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 39,
+     "enrolled": 40,
      "capacity": 40
     },
     {
@@ -38924,7 +38900,7 @@
      "type": "DIS 1C",
      "start_time": "05:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 29,
+     "enrolled": 28,
      "capacity": 30
     }
    ],
@@ -39201,7 +39177,7 @@
      "type": "DIS 1C",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 38,
+     "enrolled": 37,
      "capacity": 38
     },
     {
@@ -39217,7 +39193,7 @@
      "type": "DIS 2C",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 38,
+     "enrolled": 37,
      "capacity": 38
     },
     {
@@ -39357,7 +39333,7 @@
      "type": "LEC 2",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 90,
+     "enrolled": 89,
      "capacity": 90
     }
    ],
@@ -39391,7 +39367,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 141,
+     "enrolled": 140,
      "capacity": 140
     },
     {
@@ -39407,7 +39383,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 116,
+     "enrolled": 118,
      "capacity": 120
     }
    ],
@@ -39449,7 +39425,7 @@
      "type": "LEC 2",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 90,
+     "enrolled": 89,
      "capacity": 90
     }
    ],
@@ -39475,7 +39451,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 141,
+     "enrolled": 140,
      "capacity": 140
     },
     {
@@ -39493,7 +39469,7 @@
      "type": "LAB 1",
      "start_time": "08:20 AM",
      "end_time": "11:20 AM",
-     "enrolled": 16,
+     "enrolled": 21,
      "capacity": 100
     },
     {
@@ -39509,7 +39485,7 @@
      "type": "DIS 1A",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 58,
+     "enrolled": 60,
      "capacity": 60
     }
    ],
@@ -39960,7 +39936,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": 80
     },
     {
@@ -39992,7 +39968,7 @@
      "type": "LEC 2",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 76,
+     "enrolled": 77,
      "capacity": 80
     },
     {
@@ -40026,7 +40002,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "06:50 PM",
-     "enrolled": 39,
+     "enrolled": 40,
      "capacity": 60
     }
    ],
@@ -40036,7 +40012,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": 80
     },
     {
@@ -40068,7 +40044,7 @@
      "type": "LEC 2",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 76,
+     "enrolled": 77,
      "capacity": 80
     }
    ],
@@ -40112,7 +40088,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 25,
+     "enrolled": 26,
      "capacity": 80
     },
     {
@@ -40152,7 +40128,7 @@
      "type": "LEC 2",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 76,
+     "enrolled": 77,
      "capacity": 80
     }
    ],
@@ -40198,7 +40174,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 73,
+     "enrolled": 75,
      "capacity": 80
     },
     {
@@ -40246,7 +40222,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "06:15 PM",
-     "enrolled": 34,
+     "enrolled": 36,
      "capacity": 60
     }
    ],
@@ -40280,7 +40256,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -40288,7 +40264,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 89,
+     "enrolled": 90,
      "capacity": 92
     }
    ],
@@ -40306,7 +40282,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 73,
+     "enrolled": 75,
      "capacity": 80
     },
     {
@@ -40354,7 +40330,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "06:15 PM",
-     "enrolled": 34,
+     "enrolled": 36,
      "capacity": 60
     }
    ],
@@ -40388,7 +40364,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -40396,7 +40372,7 @@
      "type": "LEC 1",
      "start_time": "03:30 PM",
      "end_time": "04:45 PM",
-     "enrolled": 89,
+     "enrolled": 90,
      "capacity": 92
     }
    ],
@@ -40414,7 +40390,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 73,
+     "enrolled": 75,
      "capacity": 80
     },
     {
@@ -40534,7 +40510,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 59,
+     "enrolled": 58,
      "capacity": 60
     },
     {
@@ -40618,7 +40594,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 59,
+     "enrolled": 58,
      "capacity": 60
     },
     {
@@ -41768,7 +41744,7 @@
      "type": "DIS 1C",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": 20
     },
     {
@@ -41776,7 +41752,7 @@
      "type": "SEM 1",
      "start_time": "03:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 20
     }
    ],
@@ -41886,7 +41862,7 @@
      "type": "DIS 1D",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 20
     },
     {
@@ -42041,7 +42017,7 @@
      "type": "DIS 1C",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": 25
     }
    ],
@@ -42051,7 +42027,7 @@
      "type": "DIS 1K",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 6,
+     "enrolled": 7,
      "capacity": 20
     },
     {
@@ -42109,7 +42085,7 @@
      "type": "DIS 1G",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": 25
     },
     {
@@ -42332,7 +42308,7 @@
      "type": "DIS 1F",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 30,
+     "enrolled": 29,
      "capacity": 30
     },
     {
@@ -42521,7 +42497,7 @@
      "type": "LAB 1C",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 37,
+     "enrolled": 36,
      "capacity": 37
     },
     {
@@ -43224,7 +43200,7 @@
      "type": "DIS 1D",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": 25
     }
    ],
@@ -43364,7 +43340,7 @@
      "type": "DIS 1B",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 27,
+     "enrolled": 26,
      "capacity": 27
     },
     {
@@ -43398,7 +43374,7 @@
      "type": "DIS 1A",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 39,
+     "enrolled": 40,
      "capacity": 40
     },
     {
@@ -43474,7 +43450,7 @@
      "type": "DIS 1B",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 34,
+     "enrolled": 35,
      "capacity": 40
     },
     {
@@ -43548,7 +43524,7 @@
      "type": "DIS 1B",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": 33
     },
     {
@@ -43630,7 +43606,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 27,
+     "enrolled": 26,
      "capacity": 35
     }
    ],
@@ -43672,7 +43648,7 @@
      "type": "DIS 1B",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 15,
+     "enrolled": 16,
      "capacity": 25
     },
     {
@@ -43794,7 +43770,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 36,
+     "enrolled": 35,
      "capacity": 40
     },
     {
@@ -43862,7 +43838,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 36,
+     "enrolled": 35,
      "capacity": 40
     },
     {
@@ -43962,7 +43938,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 36,
+     "enrolled": 35,
      "capacity": 40
     },
     {
@@ -43970,7 +43946,7 @@
      "type": "DIS 3A",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 60,
+     "enrolled": 59,
      "capacity": 60
     },
     {
@@ -44184,7 +44160,7 @@
      "type": "SEM 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 45,
+     "enrolled": 46,
      "capacity": 70
     },
     {
@@ -44211,7 +44187,7 @@
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
      "enrolled": 60,
-     "capacity": 60
+     "capacity": 63
     },
     {
      "course": "COM SCI M151B",
@@ -44234,7 +44210,7 @@
      "type": "DIS 3B",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 57,
+     "enrolled": 58,
      "capacity": 60
     }
    ],
@@ -44350,7 +44326,7 @@
      "type": "DIS 1K",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": 25
     },
     {
@@ -44993,7 +44969,7 @@
      "type": "DIS 1C",
      "start_time": "01:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 26,
+     "enrolled": 27,
      "capacity": 27
     },
     {
@@ -45001,7 +44977,7 @@
      "type": "DIS 1D",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 26,
+     "enrolled": 27,
      "capacity": 27
     },
     {
@@ -45300,7 +45276,7 @@
      "type": "DIS 1C",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 18,
+     "enrolled": 19,
      "capacity": 20
     }
    ],
@@ -45334,7 +45310,7 @@
      "type": "DIS 1A",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 25,
+     "enrolled": 24,
      "capacity": 25
     },
     {
@@ -45360,7 +45336,7 @@
      "type": "DIS 1G",
      "start_time": "08:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": 21
     },
     {
@@ -45952,7 +45928,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 118,
+     "enrolled": 119,
      "capacity": 135
     },
     {
@@ -46010,7 +45986,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 290,
+     "enrolled": 291,
      "capacity": 291
     },
     {
@@ -46042,7 +46018,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "04:50 PM",
-     "enrolled": 198,
+     "enrolled": 199,
      "capacity": 210
     },
     {
@@ -46060,7 +46036,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 118,
+     "enrolled": 119,
      "capacity": 135
     },
     {
@@ -46118,7 +46094,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "09:15 AM",
-     "enrolled": 290,
+     "enrolled": 291,
      "capacity": 291
     },
     {
@@ -46593,7 +46569,7 @@
      "type": "LEC 9",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": 30
     }
    ],
@@ -46669,7 +46645,7 @@
      "type": "LEC 9",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": 30
     }
    ],
@@ -46859,10 +46835,10 @@
     },
     {
      "course": "COMM 198B",
-     "type": "TUT 1",
+     "type": "TUT 3",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": 0
     }
    ],
@@ -46972,7 +46948,7 @@
      "type": "DIS 1B",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 27,
+     "enrolled": 28,
      "capacity": 30
     },
     {
@@ -46980,7 +46956,7 @@
      "type": "DIS 1C",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 29,
+     "enrolled": 30,
      "capacity": 30
     },
     {
@@ -47041,10 +47017,10 @@
     },
     {
      "course": "COMM 198B",
-     "type": "TUT 1",
+     "type": "TUT 3",
      "start_time": "03:30 PM",
      "end_time": "05:50 PM",
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": 0
     }
    ],
@@ -47069,10 +47045,10 @@
     },
     {
      "course": "COMM 198B",
-     "type": "TUT 1",
+     "type": "TUT 3",
      "start_time": "03:30 PM",
      "end_time": "05:50 PM",
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": 0
     }
    ],
@@ -47188,7 +47164,7 @@
      "type": "DIS 1H",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 19,
+     "enrolled": 20,
      "capacity": 20
     },
     {
@@ -47240,7 +47216,7 @@
      "type": "DIS 1D",
      "start_time": "08:00 AM",
      "end_time": "08:50 AM",
-     "enrolled": 20,
+     "enrolled": 19,
      "capacity": 20
     },
     {
@@ -47374,14 +47350,6 @@
    ],
    "Tuesday": [
     {
-     "course": "COMPTNG 10A",
-     "type": "DIS 2A",
-     "start_time": "09:00 AM",
-     "end_time": "09:50 AM",
-     "enrolled": 0,
-     "capacity": 0
-    },
-    {
      "course": "MATH 131AH",
      "type": "DIS 1A",
      "start_time": "11:00 AM",
@@ -47466,19 +47434,11 @@
    ],
    "Thursday": [
     {
-     "course": "COMPTNG 10A",
-     "type": "DIS 2A",
-     "start_time": "09:00 AM",
-     "end_time": "09:50 AM",
-     "enrolled": 0,
-     "capacity": 0
-    },
-    {
      "course": "MATH 31AL",
      "type": "DIS 1B",
      "start_time": "10:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 4,
+     "enrolled": 0,
      "capacity": 0
     },
     {
@@ -47635,7 +47595,7 @@
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
      "enrolled": 30,
-     "capacity": 28
+     "capacity": 30
     },
     {
      "course": "SOC GEN 188",
@@ -47718,7 +47678,7 @@
      "type": "DIS 1E",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 23,
+     "enrolled": 24,
      "capacity": 25
     },
     {
@@ -47821,10 +47781,10 @@
     },
     {
      "course": "COMM 198B",
-     "type": "TUT 1",
+     "type": "TUT 3",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": 0
     },
     {
@@ -48509,7 +48469,7 @@
      "type": "LEC 1",
      "start_time": "08:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 0,
+     "enrolled": 1,
      "capacity": 30
     },
     {
@@ -48541,7 +48501,7 @@
      "type": "DIS 2C",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 35,
+     "enrolled": 38,
      "capacity": 35
     }
    ],
@@ -48633,7 +48593,7 @@
      "type": "DIS 2D",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 31,
+     "enrolled": 34,
      "capacity": 35
     }
    ],
@@ -48962,7 +48922,7 @@
      "type": "DIS 1B",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 19,
+     "enrolled": 18,
      "capacity": 30
     },
     {
@@ -49048,14 +49008,6 @@
      "capacity": 45
     },
     {
-     "course": "COMPTNG 10A",
-     "type": "DIS 2B",
-     "start_time": "01:00 PM",
-     "end_time": "01:50 PM",
-     "enrolled": 0,
-     "capacity": 0
-    },
-    {
      "course": "PHYSCI 3",
      "type": "LEC 1",
      "start_time": "02:00 PM",
@@ -49130,14 +49082,6 @@
      "end_time": "12:15 PM",
      "enrolled": 46,
      "capacity": 45
-    },
-    {
-     "course": "COMPTNG 10A",
-     "type": "DIS 2B",
-     "start_time": "01:00 PM",
-     "end_time": "01:50 PM",
-     "enrolled": 0,
-     "capacity": 0
     },
     {
      "course": "PHYSCI 3",
@@ -49251,7 +49195,7 @@
      "type": "SEM 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 38,
+     "enrolled": 39,
      "capacity": 45
     }
    ],
@@ -49327,7 +49271,7 @@
      "type": "SEM 1",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 38,
+     "enrolled": 39,
      "capacity": 45
     },
     {
@@ -49387,7 +49331,7 @@
      "type": "DIS 1B",
      "start_time": "12:00 PM",
      "end_time": "01:50 PM",
-     "enrolled": 38,
+     "enrolled": 39,
      "capacity": 39
     }
    ],
@@ -49734,7 +49678,7 @@
      "type": "DIS 2E",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 6,
+     "enrolled": 0,
      "capacity": 0
     },
     {
@@ -49834,7 +49778,7 @@
      "type": "DIS 2F",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 3,
+     "enrolled": 0,
      "capacity": 0
     }
    ],
@@ -49868,7 +49812,7 @@
      "type": "DIS 1D",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 25,
+     "enrolled": 24,
      "capacity": 0
     },
     {
@@ -49950,7 +49894,7 @@
      "type": "DIS 1A",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": 30
     },
     {
@@ -50000,7 +49944,7 @@
      "type": "LEC 2",
      "start_time": "09:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 30,
+     "enrolled": 32,
      "capacity": 40
     },
     {
@@ -50116,7 +50060,7 @@
      "type": "DIS 1A",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 38,
+     "enrolled": 39,
      "capacity": 45
     }
    ],
@@ -50257,7 +50201,7 @@
      "type": "DIS 1F",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 1,
+     "enrolled": 0,
      "capacity": 0
     },
     {
@@ -50273,7 +50217,7 @@
      "type": "DIS 1B",
      "start_time": "06:00 PM",
      "end_time": "06:50 PM",
-     "enrolled": 20,
+     "enrolled": 18,
      "capacity": 20
     },
     {
@@ -50388,7 +50332,7 @@
      "type": "LEC 1",
      "start_time": "05:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 75,
+     "enrolled": 77,
      "capacity": 100
     }
    ],
@@ -50406,7 +50350,7 @@
      "type": "DIS 1A",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 31,
+     "enrolled": 32,
      "capacity": 35
     },
     {
@@ -50422,7 +50366,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 96,
+     "enrolled": 95,
      "capacity": 120
     },
     {
@@ -50522,7 +50466,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 96,
+     "enrolled": 95,
      "capacity": 120
     },
     {
@@ -50564,7 +50508,7 @@
      "type": "DIS 1C",
      "start_time": "02:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 50,
+     "enrolled": 49,
      "capacity": 51
     }
    ],
@@ -50701,7 +50645,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 112,
+     "enrolled": 113,
      "capacity": 132
     },
     {
@@ -50735,7 +50679,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 120,
+     "enrolled": 119,
      "capacity": 120
     },
     {
@@ -50751,7 +50695,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 137,
+     "enrolled": 138,
      "capacity": 138
     }
    ],
@@ -50785,7 +50729,7 @@
      "type": "LEC 1",
      "start_time": "02:00 PM",
      "end_time": "03:15 PM",
-     "enrolled": 112,
+     "enrolled": 113,
      "capacity": 132
     },
     {
@@ -50819,7 +50763,7 @@
      "type": "LEC 1",
      "start_time": "12:30 PM",
      "end_time": "01:45 PM",
-     "enrolled": 120,
+     "enrolled": 119,
      "capacity": 120
     },
     {
@@ -50835,7 +50779,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 137,
+     "enrolled": 138,
      "capacity": 138
     }
    ],
@@ -51104,7 +51048,7 @@
      "type": "FLD 1A",
      "start_time": "05:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 1,
+     "enrolled": 4,
      "capacity": 23
     }
    ],
@@ -51170,7 +51114,7 @@
      "type": "DIS 1D",
      "start_time": "06:00 PM",
      "end_time": "06:50 PM",
-     "enrolled": 15,
+     "enrolled": 16,
      "capacity": 18
     }
    ],
@@ -51304,7 +51248,7 @@
      "type": "DIS 1E",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 14,
+     "enrolled": 13,
      "capacity": 20
     },
     {
@@ -51312,7 +51256,7 @@
      "type": "DIS 1F",
      "start_time": "11:00 AM",
      "end_time": "11:50 AM",
-     "enrolled": 12,
+     "enrolled": 13,
      "capacity": 20
     },
     {
@@ -51328,7 +51272,7 @@
      "type": "SEM 1",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 5,
+     "enrolled": 7,
      "capacity": 20
     },
     {
@@ -51652,7 +51596,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": 45
     },
     {
@@ -51734,7 +51678,7 @@
      "type": "DIS 1B",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 28,
+     "enrolled": 29,
      "capacity": 30
     },
     {
@@ -51760,7 +51704,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": 45
     },
     {
@@ -51892,7 +51836,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 24,
+     "enrolled": 25,
      "capacity": 45
     },
     {
@@ -52532,7 +52476,7 @@
      "type": "DIS 1B",
      "start_time": "02:00 PM",
      "end_time": "02:50 PM",
-     "enrolled": 48,
+     "enrolled": 47,
      "capacity": 57
     },
     {
@@ -52664,7 +52608,7 @@
      "type": "DIS 1I",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 17,
+     "enrolled": 18,
      "capacity": 20
     },
     {
@@ -52682,7 +52626,7 @@
      "type": "DIS 2E",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 47,
+     "enrolled": 48,
      "capacity": 50
     },
     {
@@ -52738,7 +52682,7 @@
      "type": "LEC 080",
      "start_time": "06:00 PM",
      "end_time": "08:50 PM",
-     "enrolled": 20,
+     "enrolled": 21,
      "capacity": 80
     }
    ],
@@ -52941,7 +52885,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 192,
+     "enrolled": 190,
      "capacity": 210
     },
     {
@@ -53057,7 +53001,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 192,
+     "enrolled": 190,
      "capacity": 210
     },
     {
@@ -53115,7 +53059,7 @@
      "type": "LEC 3",
      "start_time": "08:00 AM",
      "end_time": "08:50 AM",
-     "enrolled": 202,
+     "enrolled": 201,
      "capacity": 0
     },
     {
@@ -53165,7 +53109,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 192,
+     "enrolled": 190,
      "capacity": 210
     },
     {
@@ -53245,7 +53189,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 236,
+     "enrolled": 235,
      "capacity": 342
     },
     {
@@ -53253,7 +53197,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 180,
+     "enrolled": 179,
      "capacity": 180
     },
     {
@@ -53269,7 +53213,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 310,
+     "enrolled": 311,
      "capacity": 315
     },
     {
@@ -53293,7 +53237,7 @@
      "type": "LEC 3",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 143,
+     "enrolled": 141,
      "capacity": 330
     },
     {
@@ -53327,7 +53271,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 198,
+     "enrolled": 200,
      "capacity": 325
     },
     {
@@ -53361,7 +53305,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 236,
+     "enrolled": 235,
      "capacity": 342
     },
     {
@@ -53369,7 +53313,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 180,
+     "enrolled": 179,
      "capacity": 180
     },
     {
@@ -53385,7 +53329,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 310,
+     "enrolled": 311,
      "capacity": 315
     },
     {
@@ -53409,7 +53353,7 @@
      "type": "LEC 3",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 143,
+     "enrolled": 141,
      "capacity": 330
     },
     {
@@ -53427,7 +53371,7 @@
      "type": "LEC 2",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 320,
+     "enrolled": 319,
      "capacity": 0
     },
     {
@@ -53435,7 +53379,7 @@
      "type": "LEC 1",
      "start_time": "11:00 AM",
      "end_time": "12:15 PM",
-     "enrolled": 198,
+     "enrolled": 200,
      "capacity": 325
     },
     {
@@ -53469,7 +53413,7 @@
      "type": "LEC 1",
      "start_time": "09:00 AM",
      "end_time": "09:50 AM",
-     "enrolled": 236,
+     "enrolled": 235,
      "capacity": 342
     },
     {
@@ -53477,7 +53421,7 @@
      "type": "LEC 1",
      "start_time": "10:00 AM",
      "end_time": "10:50 AM",
-     "enrolled": 180,
+     "enrolled": 179,
      "capacity": 180
     },
     {
@@ -53493,7 +53437,7 @@
      "type": "LEC 2",
      "start_time": "12:00 PM",
      "end_time": "12:50 PM",
-     "enrolled": 310,
+     "enrolled": 311,
      "capacity": 315
     },
     {
@@ -53517,7 +53461,7 @@
      "type": "LEC 3",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 143,
+     "enrolled": 141,
      "capacity": 330
     }
    ],
@@ -53605,7 +53549,7 @@
      "type": "LEC 4",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 205,
+     "enrolled": 204,
      "capacity": 210
     },
     {
@@ -53613,7 +53557,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 136,
+     "enrolled": 135,
      "capacity": 240
     }
    ],
@@ -53713,7 +53657,7 @@
      "type": "LEC 4",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 205,
+     "enrolled": 204,
      "capacity": 210
     },
     {
@@ -53721,7 +53665,7 @@
      "type": "LEC 1",
      "start_time": "04:00 PM",
      "end_time": "05:50 PM",
-     "enrolled": 136,
+     "enrolled": 135,
      "capacity": 240
     }
    ],
@@ -53813,7 +53757,7 @@
      "type": "LEC 4",
      "start_time": "03:00 PM",
      "end_time": "03:50 PM",
-     "enrolled": 205,
+     "enrolled": 204,
      "capacity": 210
     }
    ],
@@ -53912,7 +53856,7 @@
      "type": "SEM 1",
      "start_time": "06:00 PM",
      "end_time": "07:50 PM",
-     "enrolled": 33,
+     "enrolled": 32,
      "capacity": 70
     }
    ],
