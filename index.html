@@ -5,31 +5,34 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>UCLA StudySpace</title>
     <meta name="description" content="Find empty UCLA classrooms to study in, right now.">
+    <script>try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
     <style>
-        :root{--accent:#60a5fa;--muted:#94a3b8;--bg:#0f172a;--card:#1f2937;--panel:#1e3a5f;--text:#e5e7eb;--free:#34d399;--busy:#f87171;--event:#f59e0b}
+        :root{--accent:#2563eb;--muted:#6b7280;--bg:#f6f7f9;--card:#fff;--panel:#dbeafe;--text:#1b1d21;--free:#059669;--busy:#dc2626;--event:#b45309;--head:#1b1d21;--link:#2563eb;--link-hover:#1d4ed8;--line:#e1e4e8;--edge:#e1e4e8;--sunk:#f3f4f6;--closed:#9ca3af;--cal-label:#6b7280;--grid:rgba(37,99,235,0.18);--shadow:rgba(0,0,0,0.12);color-scheme:light}
+        @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent:#60a5fa;--muted:#94a3b8;--bg:#0f172a;--card:#1f2937;--panel:#1e3a5f;--text:#e5e7eb;--free:#34d399;--busy:#f87171;--event:#f59e0b;--head:#f8fafc;--link:#93c5fd;--link-hover:#bfdbfe;--line:#334155;--edge:#1f2937;--sunk:#111827;--closed:#0b1220;--cal-label:#cbd5e1;--grid:rgba(96,165,250,0.12);--shadow:rgba(0,0,0,0.3);color-scheme:dark}}
+        :root[data-theme="dark"]{--accent:#60a5fa;--muted:#94a3b8;--bg:#0f172a;--card:#1f2937;--panel:#1e3a5f;--text:#e5e7eb;--free:#34d399;--busy:#f87171;--event:#f59e0b;--head:#f8fafc;--link:#93c5fd;--link-hover:#bfdbfe;--line:#334155;--edge:#1f2937;--sunk:#111827;--closed:#0b1220;--cal-label:#cbd5e1;--grid:rgba(96,165,250,0.12);--shadow:rgba(0,0,0,0.3);color-scheme:dark}
         *{box-sizing:border-box}
         body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);margin:0;color:var(--text)}
-        a{color:#93c5fd} a:hover{color:#bfdbfe}
-        header{padding:20px 24px 4px}
-        header h1{margin:0;font-size:1.2rem;color:#f8fafc}
+        a{color:var(--link)} a:hover{color:var(--link-hover)}
+        header{padding:20px 24px 4px;position:relative}
+        header h1{margin:0;font-size:1.2rem;color:var(--head)}
         header p{margin:6px 0 0;color:var(--muted);font-size:0.9rem}
         main{padding:8px 0}
-        input,select{padding:8px;border:1px solid var(--card);border-radius:6px;background:var(--card);color:var(--text);font:inherit;font-size:0.95rem}
+        input,select{padding:8px;border:1px solid var(--edge);border-radius:6px;background:var(--card);color:var(--text);font:inherit;font-size:0.95rem}
         .full-filters{padding:12px 20px}
         .selectors-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
         .filter-group{display:flex;flex-direction:column;gap:6px}
         .day-time-row{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:12px}
         .day-filter{display:flex;gap:6px;flex-wrap:wrap}
-        .day-btn{padding:6px 8px;border-radius:6px;border:1px solid var(--card);background:var(--card);cursor:pointer;color:var(--text);font:inherit}
-        .area-switch{display:inline-flex;flex-wrap:wrap;border-radius:8px;overflow:hidden;border:1px solid #334155;margin-bottom:12px;max-width:100%}
+        .day-btn{padding:6px 8px;border-radius:6px;border:1px solid var(--edge);background:var(--card);cursor:pointer;color:var(--text);font:inherit}
+        .area-switch{display:inline-flex;flex-wrap:wrap;border-radius:8px;overflow:hidden;border:1px solid var(--line);margin-bottom:12px;max-width:100%}
         .area-switch button{padding:8px 16px;border:0;background:var(--card);color:var(--text);font:inherit;font-weight:600;cursor:pointer}
-        .area-switch button+button{border-left:1px solid #334155}
+        .area-switch button+button{border-left:1px solid var(--line)}
         .area-switch button.active{background:var(--accent);color:#fff}
         @media (max-width:420px){.area-switch button{padding:8px 9px;font-size:0.88rem}}
         .day-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
         .time-picker{display:flex;gap:6px;align-items:center}
         .custom-multiselect{position:relative}
-        .multiselect-display{padding:8px;border-radius:6px;background:var(--card);cursor:pointer;user-select:none}
+        .multiselect-display{padding:8px;border:1px solid var(--edge);border-radius:6px;background:var(--card);cursor:pointer;user-select:none}
         .multiselect-dropdown{display:none;position:absolute;top:100%;left:0;right:0;background:var(--panel);border-radius:6px;z-index:1000;margin-top:4px;max-height:300px;overflow-y:auto}
         .multiselect-dropdown.open{display:block}
         .multiselect-dropdown label{display:flex;align-items:center;gap:8px;padding:8px 12px;cursor:pointer}
@@ -37,10 +40,10 @@
         .multiselect-dropdown .dd-group{padding:8px 12px 2px;font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
         .multiselect-dropdown .dd-name{color:var(--muted);font-size:0.8rem}
         .characteristics-row{margin-top:12px}
-        .checkbox-group{max-height:320px;overflow:auto;padding:12px;border-radius:10px;background:var(--card)}
+        .checkbox-group{max-height:320px;overflow:auto;padding:12px;border:1px solid var(--edge);border-radius:10px;background:var(--card)}
         .char-columns{display:flex;gap:16px;align-items:flex-start}
         .char-column{flex:1 1 240px;min-width:200px;max-width:360px;display:flex;flex-direction:column;gap:8px}
-        .char-group{border:1px solid #334155;padding:6px;border-radius:6px}
+        .char-group{border:1px solid var(--line);padding:6px;border-radius:6px}
         .char-group-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;font-weight:600;font-size:0.95rem}
         .char-group-list{display:flex;flex-direction:column;gap:4px}
         .checkbox-item{display:flex;align-items:center;gap:6px;padding:2px 4px;border-radius:4px}
@@ -48,7 +51,7 @@
         .checkbox-item input{margin:0;accent-color:var(--accent)}
         .checkbox-item label{font-size:0.92rem;line-height:1.1}
         .controls-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:12px}
-        .btn{background:var(--card);border:1px solid var(--card);padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--text);font:inherit;font-size:0.9rem;transition:border-color .12s,transform .12s}
+        .btn{background:var(--card);border:1px solid var(--edge);padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--text);font:inherit;font-size:0.9rem;transition:border-color .12s,transform .12s}
         .btn:hover{transform:translateY(-1px);border-color:var(--accent)}
         .btn-details{background:#3b82f6;color:#fff;border-color:#3b82f6}
         .btn.toggle.on{background:#3b82f6;color:#fff;border-color:#3b82f6}
@@ -58,16 +61,16 @@
         @media (max-width:640px){.results{grid-template-columns:1fr}}
         @media (max-width:880px){.selectors-grid{grid-template-columns:1fr}.day-time-row{flex-direction:column;align-items:stretch}.checkbox-group{max-height:180px}.full-filters{padding:12px}.results{padding:0 12px}}
         @media (max-width:700px){.char-columns{flex-direction:column}.char-column{max-width:none;min-width:0}}
-        .room-card{background:var(--card);border:1px solid var(--card);padding:12px;border-radius:12px;display:flex;flex-direction:column;cursor:pointer;transition:transform .12s,box-shadow .12s}
-        .room-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,0.3);border-color:rgba(96,165,250,0.2)}
-        .room-image{width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:8px;margin-bottom:10px;background:#111827}
+        .room-card{background:var(--card);border:1px solid var(--edge);padding:12px;border-radius:12px;display:flex;flex-direction:column;cursor:pointer;transition:transform .12s,box-shadow .12s}
+        .room-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px var(--shadow);border-color:rgba(96,165,250,0.2)}
+        .room-image{width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:8px;margin-bottom:10px;background:var(--sunk)}
         .room-image img{width:100%;height:100%;object-fit:cover;display:block}
         .room-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
-        .room-title{font-weight:600;margin:0;color:#f8fafc;font-size:1.05rem}
+        .room-title{font-weight:600;margin:0;color:var(--head);font-size:1.05rem}
         .pct{font-size:0.8rem;color:var(--muted);white-space:nowrap}
         .near-msg{font-size:0.8rem;color:var(--muted)}
         .room-info{display:flex;gap:8px;flex-wrap:wrap;font-size:0.9rem}
-        .badge{padding:4px 8px;border-radius:6px;font-size:0.8rem;background:#111827}
+        .badge{padding:4px 8px;border-radius:6px;font-size:0.8rem;background:var(--sunk)}
         .status{margin-top:8px;font-size:0.9rem;font-weight:600}
         .status.free{color:var(--free)} .status.busy{color:var(--busy)}
         .status small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
@@ -82,28 +85,38 @@
         .cal-head-day.today{color:var(--accent)}
         .cal-body{height:400px}
         .cal-time-col{display:flex;flex-direction:column}
-        .cal-time-label{flex:1;font-size:0.62rem;color:#cbd5e1;text-align:center;border-top:1px solid rgba(96,165,250,0.12);padding-top:1px}
-        .cal-col{flex:1;position:relative;border-left:1px solid rgba(96,165,250,0.08);background-image:repeating-linear-gradient(180deg,rgba(96,165,250,0.12) 0 1px,transparent 1px calc(100%/16))}
-        .cal-ev{position:absolute;left:1px;right:1px;background:var(--accent);border-radius:3px;overflow:hidden;font-size:0.55rem;line-height:1.1;color:#0f172a;padding:1px 2px;font-weight:600}
-        .cal-ev.org{background:var(--event)}
+        .cal-time-label{flex:1;font-size:0.62rem;color:var(--cal-label);text-align:center;border-top:1px solid var(--grid);padding-top:1px}
+        .cal-col{flex:1;position:relative;border-left:1px solid var(--grid);background-image:repeating-linear-gradient(180deg,var(--grid) 0 1px,transparent 1px calc(100%/16))}
+        .cal-ev{position:absolute;left:1px;right:1px;background:#60a5fa;border-radius:3px;overflow:hidden;font-size:0.55rem;line-height:1.1;color:#0f172a;padding:1px 2px;font-weight:600}
+        .cal-ev.org{background:#f59e0b}
         .cal-ev.res{background:#a78bfa}
-        .cal-ev.closed{background:#0b1220;opacity:.85}
+        .cal-ev.closed{background:var(--closed);opacity:.85}
         .cal-ev.gap{background:repeating-linear-gradient(45deg,rgba(148,163,184,0.35) 0 3px,transparent 3px 6px);z-index:1}
         .cal-now{position:absolute;left:0;right:0;height:2px;background:var(--busy);z-index:3}
         .legend{display:flex;gap:12px;font-size:0.75rem;color:var(--muted);margin-top:6px}
         .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
         .event-list{margin:10px 0 0;padding:0;list-style:none;font-size:0.85rem}
-        .event-list li{padding:6px 0;border-top:1px solid #334155}
+        .event-list li{padding:6px 0;border-top:1px solid var(--line)}
         .event-list .when{color:var(--event);font-weight:600;margin-right:6px}
         .event-list .org{color:var(--muted);font-size:0.78rem}
         .no-results{padding:28px;text-align:center;color:var(--muted);grid-column:1/-1}
         footer{padding:22px 10px;text-align:center;color:var(--muted);font-size:0.85rem}
+        .theme{position:absolute;top:16px;right:20px;padding:6px 8px}
+        .theme svg{width:18px;height:18px;display:block}
+        /* sun shows in dark mode (click for light), moon in light mode */
+        .theme .sun{display:none}
+        @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme .sun{display:block} :root:not([data-theme="light"]) .theme .moon{display:none}}
+        :root[data-theme="dark"] .theme .sun{display:block} :root[data-theme="dark"] .theme .moon{display:none}
     </style>
 </head>
 <body>
     <header>
         <h1>🎓 UCLA StudySpace</h1>
         <p id="termInfo">Loading classroom data…</p>
+        <button type="button" class="btn theme" id="theme" aria-label="Toggle light and dark mode" title="Toggle light and dark mode">
+            <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
     </header>
 
     <main>
@@ -193,6 +206,11 @@
     </footer>
 
     <script>
+    document.getElementById('theme').addEventListener('click', () => {
+        const root = document.documentElement, dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        root.dataset.theme = dark ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    });
     'use strict';
     const DAYS = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
     const CAL_START = 7*60, CAL_END = 23*60;        // calendar grid window
@@ -660,7 +678,7 @@
             `<li><span class="when">${new Date(e.date + 'T12:00').toLocaleDateString('en-US', {weekday:'short', month:'numeric', day:'numeric'})} ${fmtMin(e.s)}</span>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.label)}</a>` : esc(e.label)}${e.sub ? `<div class="org">${esc(e.sub)}</div>` : ''}</li>`).join('')}</ul>` : '';
         return `<div>${chars}</div>
             <div class="schedule-calendar">${head}${body}</div>
-            <div class="legend">${r.reservable ? `<span><i style="background:#a78bfa"></i>Reserved</span><span><i style="background:#0b1220"></i>Closed</span>` : `<span><i style="background:var(--accent)"></i>Class (weekly)</span><span><i style="background:var(--event)"></i>Club / org event</span>`}<span><i style="background:repeating-linear-gradient(45deg,rgba(148,163,184,0.6) 0 2px,transparent 2px 4px)"></i>Gap under 1 hr</span></div>
+            <div class="legend">${r.reservable ? `<span><i style="background:#a78bfa"></i>Reserved</span><span><i style="background:var(--closed)"></i>Closed</span>` : `<span><i style="background:#60a5fa"></i>Class (weekly)</span><span><i style="background:#f59e0b"></i>Club / org event</span>`}<span><i style="background:repeating-linear-gradient(45deg,rgba(148,163,184,0.6) 0 2px,transparent 2px 4px)"></i>Gap under 1 hr</span></div>
             ${events}
             <div style="margin-top:12px;text-align:right"><a href="${esc(r.url || '#')}" target="_blank" rel="noopener">${linkLabel(r)}</a></div>`;
     }
